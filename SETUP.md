@@ -9,9 +9,9 @@ Three things to do, in order. Budget 20–30 minutes the first time.
 
 ## 1. Make the data repo (3 min)
 
-1. On github.com, **New repository** → name it `workout-log`, **Private** → Create.
-   Keep it private: it holds session notes and Apple Health body measurements.
-   The app's code lives in its own public repo; the data does not.
+1. On github.com, **New repository** → name it `workout-log` → Create.
+   Public or private both work. Public means your session notes, coaching notes and
+   Apple Health body measurements are visible to anyone.
 2. Make a fine-grained token: **Settings → Developer settings → Personal access tokens →
    Fine-grained tokens → Generate new token**.
    - Repository access: **Only select repositories** → `workout-log`
