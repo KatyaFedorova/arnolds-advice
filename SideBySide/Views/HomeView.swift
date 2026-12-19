@@ -77,11 +77,11 @@ struct HomeView: View {
                 .padding(.bottom, 40)
             }
             .background(Theme.bg)
-            .navigationTitle("Benny Workout Monster")
+            .navigationTitle("Arnold's Advice")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .principal) {
-                    Text("Benny Workout Monster")
+                    Text("Arnold's Advice")
                         .font(Theme.display(17))
                         .foregroundStyle(Theme.hero)
                 }

@@ -1,4 +1,4 @@
-# Benny Workout Monster
+# Arnold's Advice
 
 A native iOS strength-training logger built with SwiftUI. Logs left and right sides
 separately, reads body composition from Apple Health, and works fully offline in the gym.

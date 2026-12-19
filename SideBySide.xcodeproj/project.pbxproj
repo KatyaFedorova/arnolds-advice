@@ -187,7 +187,7 @@
 				DEVELOPMENT_TEAM = QJUU8GB3C5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Benny Workout Monster";
+				INFOPLIST_KEY_CFBundleDisplayName = "Arnold's Advice";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Reads your weight and body composition from Apple Health so your training log can show whether a cut is costing you muscle.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "This app does not write to Health. The permission exists only because the HealthKit capability requires it; nothing is ever saved back to your Health data.";
@@ -219,7 +219,7 @@
 				DEVELOPMENT_TEAM = QJUU8GB3C5;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Benny Workout Monster";
+				INFOPLIST_KEY_CFBundleDisplayName = "Arnold's Advice";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_NSHealthShareUsageDescription = "Reads your weight and body composition from Apple Health so your training log can show whether a cut is costing you muscle.";
 				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "This app does not write to Health. The permission exists only because the HealthKit capability requires it; nothing is ever saved back to your Health data.";

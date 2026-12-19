@@ -1,4 +1,4 @@
-# Benny Workout Monster — setup
+# Arnold's Advice — setup
 
 A native iOS workout logger. Saves to the phone first, then pushes each workout as
 a JSON file to a private GitHub repo you own.
